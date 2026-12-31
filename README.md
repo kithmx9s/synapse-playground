@@ -19,3 +19,10 @@ Choose a UTF-8 comma-separated CSV with unique headers, 2–33 columns, 30–10,
 
 ## Development
 The runtime files are index.html, style.css, engine.js and ui.js. Run `node test.js` to check deterministic learning, CSV handling, feature selection and parameter counts. To host, enable GitHub Pages from the main branch and root directory. No build step is needed. Avoid committing private datasets.
+
+## Engineering
+Synapse is an independent educational project. See the [Mission 01 report](docs/report.md), [development and testing instructions](docs/testing.md) and [roadmap](docs/roadmap.md). Check the [known limitations](docs/problems.md) before interpreting extreme binary losses or R² on constant validation sets.
+
+For local development run `python3 -m http.server 8000 --bind 127.0.0.1` from the repository root and open the local site on port 8000. Run both `node test.js` and `node tests/science.js` before submitting changes. Keep datasets and credentials outside the served directory.
+
+No project licence has been selected. Public visibility alone does not grant general permission to redistribute or adapt the code. Discuss licensing with the owner before reuse.
